@@ -13,6 +13,7 @@ Display the output for given statements
     Sum of multiples of 2 in a given range.
 
 Example
+//generic functions which accepts func as argument 
 
 def sum(func: Int => Int, lb:Int, ub:Int)= {
 var total = 0
@@ -23,6 +24,7 @@ total += func(element)
 total
 }
 
+//specific functions 
 def id(i: Int)= i
 
 def sqr(i: Int)= i * i
